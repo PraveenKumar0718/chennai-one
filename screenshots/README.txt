@@ -1,0 +1,1 @@
+Save your project screenshots in this folder (frontend, backend terminal, Supabase tables, and final features).
